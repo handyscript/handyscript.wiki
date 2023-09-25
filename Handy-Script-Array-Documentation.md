@@ -1,4 +1,3 @@
-# Handy Script Arrays Manipulation
 
 This module contains extensions to the built-in `Array` object in TypeScript. It provides various sorting algorithms, array manipulation methods, and utility functions.
 
