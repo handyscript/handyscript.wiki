@@ -1,4 +1,3 @@
-# Handy Script Date Format
 
 This module contains extensions to the built-in `Date` module. It adds a few methods to the `Date` class to make it easier to work with dates.
 
