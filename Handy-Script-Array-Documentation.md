@@ -234,7 +234,7 @@ Array.prototype.radixSort(this: number[], radix?: number, order?: SortOrder): Ar
 
 **Parameters:**
 
-- `radix` - The radix to use for the sorting. Default is `10`.
+- `radix` - The radix to use for the sorting. The default is `10`.
 - `order` - The order of the sorting [SortOrder](#sort-order). Can be either `asc` or `desc`. Default is `asc`.
 - `this` - The array to sort, must be an array of numbers.
   
@@ -415,7 +415,7 @@ Array.prototype.sample(quantity?: number): T | T[]; // T is the type of the arra
 
 **Parameters:**
 
-- `quantity` - The quantity of random elements to return. Default is `1`.
+- `quantity` - The quantity of random elements to return. The default is `1`.
   
 **Returns:** The random element or an array of random elements.
 
@@ -431,7 +431,7 @@ arr.sample(3); // [2, 3, 5]
 ### Count
 
 Count the occurrences of a value in an array.
-> **⚠️ Note:** If the target not found, the method will return `0`.
+> **⚠️ Note:** If the target is not found, the method will return `0`.
 
 ```typescript
 Array.prototype.count(target: T): number; // T is the type of the array
@@ -507,7 +507,7 @@ Array.prototype.binarySearch(this: ComparableData[], target: ComparableData, sor
 
 **Parameters:**
 
-- `target` - The element to search for, should be type of [Comparable Data](#comparable-data).
+- `target` - The element to search for, should be the type of [Comparable Data](#comparable-data).
 - `sortalgo` - The sorting algorithm to use from [Binary Sort Algorithms](#binary-sort-algorithms) to sort the array before proceeding in the search process. Default is `Array.prototype.sort()`.
 - `this` -  The array to search in, must be an array of [Comparable Data](#comparable-data) type.
   
@@ -526,7 +526,7 @@ arr.binarySearch(6); // -1
 
 ### Sort Order
 
-The order of the sorting. by default it is `asc`.
+The order of the sorting. by default, it is `asc`.
 
 ```typescript
 type SortOrder = "asc" | "desc";
@@ -534,7 +534,7 @@ type SortOrder = "asc" | "desc";
 
 ### Comparable Data
 
-The data that can be compared in javascript `number | string | boolean | Date`.
+The data can be compared in javascript `number | string | boolean | Date`.
 
 ```typescript
 type ComparableData = number | string | boolean | Date;
@@ -542,7 +542,7 @@ type ComparableData = number | string | boolean | Date;
 
 ### Binary Sort Algorithms
 
-The Explicit sort algorithms used with binary search to sort the array before proceeding in the search process.
+The Explicit sort algorithms are used with binary search to sort the array before proceeding in the search process.
 
 ```typescript
 type BinarySortAlgorithms =
@@ -558,7 +558,4 @@ type BinarySortAlgorithms =
   | "shell";
 ```
 
-**© HandyScript Array 5/21/23:**
-
-This Markdown documentation includes sections for various sorting algorithms and array manipulation methods, along with their descriptions and TypeScript function signatures. The table of contents at the beginning [Back To Top](#table-of-contents) of the document allows for easy navigation. If you have any questions or suggestions, please contact us at <vvhybe@hotmail.com>.
-
+<p align="center"><b>© HandyScript Array 5/21/23</b></p>
